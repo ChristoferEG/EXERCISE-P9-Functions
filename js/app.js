@@ -17,8 +17,7 @@ function turnAround() {
 }
 
 function turnLeft() {
-  turn();
-  turn();
+  turnAround();
   turn();
 }
 
